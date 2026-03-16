@@ -1,0 +1,47 @@
+.about {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 123px;
+
+    @media (max-width: 955px) {
+        flex-direction: column;
+    
+    }
+}
+
+.avatar-wrapper {
+    flex-shrink: 0;
+
+    .avatar {
+        max-width: 100%;
+        height: auto;
+        display: block;
+    }
+
+    @media (max-width: 955px) {
+        display: flex;
+        justify-content: center;
+    }
+}
+
+.about-content {
+    max-width: 600px;
+
+    .header {
+        text-align: left;
+        margin-bottom: 20px;
+        @media (max-width: 475px) {
+            font-size: 36px;
+        }
+
+    }
+    .about-description {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        font-size: 16px;
+        line-height: 24px;
+        color: #00000099;
+    }
+}

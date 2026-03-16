@@ -1,0 +1,53 @@
+@media (max-width: 475px) {
+  .header {
+    font-size: 36px;
+  }
+}
+
+.skills-container {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.skill-card {
+  display: flex;
+  height: 180px;
+  width: 186px;
+  padding: 16px;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+  border-radius: 8px;
+  border: 1px solid #000;
+  font-weight: 800;
+  font-family: "Open Sans", sans-serif;
+}
+@media (max-width: 360px) {
+  .skill-card {
+    width: 150px;
+    height: 150px;
+  }
+}
+.skill-card i {
+  font-size: 48px;
+}
+.skill-card p {
+  font-size: 18px;
+  font-weight: 800;
+}
+
+@media (hover: hover) {
+  .skill-card:hover {
+    background-color: #000;
+    color: #fff;
+  }
+}
+@media (hover: none) {
+  .skill-card:active {
+    background-color: #000;
+    color: #fff;
+  }
+}/*# sourceMappingURL=skills.css.map */
